@@ -2,16 +2,15 @@
 
 ## Student Information
 
-- Team name:
-- Group members:
+- Team name:Candy Builders
+- Group members:Matthew Cires
 - Project: Turtle Graphics Project 3
-- Date:
+- Date:12/11/26
 
 ## AI Use
 
 Did you use an AI tool for this project?
 
-- [ ] Yes
 - [ ] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
@@ -44,7 +43,7 @@ Response:
 
 Describe one concept or programming skill you understand better after completing the project.
 
-Response:
+Response:I learned how to use functions and parameters to draw different shapes and change their size and color without rewriting the code.
 
 ## Summary
 
